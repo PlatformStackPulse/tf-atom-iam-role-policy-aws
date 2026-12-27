@@ -25,7 +25,7 @@ Terraform atom that embeds a single inline IAM policy inside an existing IAM rol
 
 ```hcl
 module "iam_role_policy" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-role-policy-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-role-policy-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "test"
